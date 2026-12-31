@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rika's Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #171717;
+    color: #eeeeee;
+    font-family: "Meiryo", sans-serif;
+    line-height: 1.9;
+}
+
+header {
+    text-align: center;
+    padding: 65px 20px;
+    background: #202020;
+    border-bottom: 1px solid #383838;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+header p {
+    color: #999999;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+nav {
+    text-align: center;
+    padding: 16px;
+    background: #1d1d1d;
+    border-bottom: 1px solid #333333;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+}
+
+section {
+    max-width: 760px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #444444;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 1px solid #383838;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    width: 30%;
+    color: #999999;
+    font-weight: normal;
+}
+
+.card {
+    background: #202020;
+    padding: 20px 24px;
+    margin: 18px 0;
+    border: 1px solid #333333;
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+a {
+    color: #c6a1a1;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.photo {
+    width: 100%;
+    max-width: 300px;
+    height: 380px;
+    object-fit: cover;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #202020;
+    color: #888888;
+    font-size: 12px;
+    margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>RIKA MIYANO</h1>
+    <p>MY PERSONAL WEBSITE</p>
+</header>
+
+<nav>
+    <a href="#profile">PROFILE</a>
+    <a href="#hobby">HOBBY</a>
+    <a href="#favorite">FAVORITE</a>
+    <a href="#dream">DREAM</a>
+</nav>
+
+<section id="profile">
+    <h2>PROFILE</h2>
+    <table>
+        <tr><th>NAME</th><td>宮野 りか</td></tr>
+        <tr><th>AGE</th><td>20歳</td></tr>
+        <tr><th>BIRTHDAY</th><td>2月20日</td></tr>
+        <tr><th>UNIVERSITY</th><td>大学2年生</td></tr>
+        <tr><th>FACULTY</th><td>経済学部</td></tr>
+        <tr><th>HOMETOWN</th><td>福岡県</td></tr>
+    </table>
+</section>
+
+<section id="hobby">
+    <h2>HOBBY</h2>
+
+    <div class="card">
+        <h3>FASHION</h3>
+        <p>趣味は洋服の買い物</p>
+        <p>好きなブランド：
+        <a href="https://www.darich.shop/" target="_blank">
+        Darich 公式サイト
+        </a></p>
+    </div>
+
+    <div class="card">
+        <h3>TRAVEL</h3>
+        <p>旅行も大好きです！今年はバリ島に行きました</p>
+
+        <div class="photos">
+            <img class="photo" src="bali-rice.jpeg" alt="バリ島の棚田">
+            <img class="photo" src="bali-money.jpeg" alt="インドネシアのお金">
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>SWEETS</h3>
+        <p>甘いものを食べることも好きです</p>
+    </div>
+</section>
+
+<section id="favorite">
+    <h2>MY FAVORITE</h2>
+    <ul>
+        <li>好きな食べ物：チョコレート</li>
+        <li>好きな色：黒</li>
+        <li>好きなアニメ：新世紀エヴァンゲリオン</li>
+    </ul>
+
+    <div class="card">
+        <p>ぜひ見て↓</p>
+        <a href="https://youtu.be/t6ju8O7a89g?si=tloqmPsrh8Hi7qp4"
+           target="_blank">
+           エヴァンゲリオンの動画はこちら
+        </a>
+    </div>
+</section>
+
+<section id="dream">
+    <h2>MY DREAM</h2>
+    <p>
+        将来の夢は、安定した収入を得て
+        たくさんお買い物をすること
+    </p>
+</section>
+
+<footer>
+    © 2026 RIKA MIYANO
+</footer>
+
+</body>
+</html>
